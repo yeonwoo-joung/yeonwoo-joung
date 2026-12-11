@@ -15,7 +15,7 @@ I intend to pursue **graduate studies that align with my career aspirations**, a
 * **Statistical Methodologies:** Statistical Inference, Data Analysis, Biostatistics, Mathematical Reasoning
 
 ### 📈 Research Project (Work In Progress)
-* **Lung Disease Research** – Initiated in June; substantive research activities commenced in November.
+* **Lung Disease Research** – Utilizing R to clean, analyze, and visualize respiratory health data to identify key clinical trends. (Initiated in June; substantive research activities commenced in November.)
 
 <!--
 **yeonwoo-joung/yeonwoo-joung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
