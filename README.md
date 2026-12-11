@@ -14,9 +14,6 @@ I intend to pursue **graduate studies that align with my career aspirations**, a
 * **Software & Tools:** RStudio, JMP, Git/GitHub, R Markdown, Microsoft Excel, Microsoft Access, Maple, Overleaf
 * **Statistical Methodologies:** Statistical Inference, Data Analysis, Biostatistics, Mathematical Reasoning
 
-### 📈 Academic Projects 
-*
-
 ### ⭐ Connect with Me
 * **LinkedIn:** www.linkedin.com/in/yeonwoojoung
 * **Email:** samjy12@gmail.com
