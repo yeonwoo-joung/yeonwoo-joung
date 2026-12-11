@@ -14,6 +14,9 @@ I intend to pursue **graduate studies that align with my career aspirations**, a
 * **Software & Tools:** RStudio, JMP, Git/GitHub, R Markdown, Microsoft Excel, Microsoft Access, Maple, Overleaf
 * **Statistical Methodologies:** Statistical Inference, Data Analysis, Biostatistics, Mathematical Reasoning
 
+### 📈 Research Project (Work In Progress)
+* **Lung Disease Research** – Initiated in June; substantive research activities commenced in November.
+
 <!--
 **yeonwoo-joung/yeonwoo-joung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
